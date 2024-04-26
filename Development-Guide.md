@@ -10,4 +10,26 @@ Then, from the top level directory "nhl_dashboard/", run the command `docker com
 Docker will take care of installing all the required packages and launching the frontend and backend on your machine.
 
 ## Local Development Setup
-TODO
+
+In this option, the user will be required to start each resource through the command line. 
+
+### Backend
+__To start the FastAPI server__:
+1. Ensure you have a virtual env. Activate your virtual env: `source env/bin/activate`
+1. Change directory into backend: `cd backend`
+1. Install all packages found in the backend directory: `pip install -r requirements.txt`
+1. Start the FastAPI server: `uvicorn app:app --reload`
+
+A UI for the API is provided by FastAPI through http://127.0.0.1:8000/docs#/
+
+__To write queries against the sqlite3 db__:
+1. Activate the virtual env: `source env/bin/activate`
+1. Start the sqlite3 editor: `sqlite3`
+1. Open the database file from backend: `.open db.sqlite`
+1. Ensure all tables are present:
+
+```
+sqlite> .tables
+boxscores  penalties  schedules  shots    
+faceoffs   rosters    shifts     teams  
+```
