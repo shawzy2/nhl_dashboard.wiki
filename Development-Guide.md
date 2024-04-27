@@ -33,3 +33,12 @@ sqlite> .tables
 boxscores  penalties  schedules  shots    
 faceoffs   rosters    shifts     teams  
 ```
+
+### Frontend
+Ensure that you have node installed ([macOS directions](https://formulae.brew.sh/formula/node)).
+1. Change directory into frontend: `cd frontend`
+1. Install the necessary packages: `npm install`
+1. Build the app: `npm run build -- --configuration development`
+1. Start the app: `ng serve --host 0.0.0.0 --configuration development`
+
+The app is accessible at http://localhost:4200/team/analysis
